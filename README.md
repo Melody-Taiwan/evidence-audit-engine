@@ -2,6 +2,8 @@
 
 Two browser-based evidence audits built from one shared core for Kiroween 2026.
 
+[Watch the 72-second project demo](https://youtu.be/cGZ4UyI_D6c).
+
 | App | What to provide | What you get |
 | --- | --- | --- |
 | [ScoreTrace](https://melody-taiwan.github.io/evidence-audit-engine/apps/scoretrace/) | A manifest with the expected case IDs and claimed resolved count, plus the per-case pass/fail records | Evidence coverage, a possible score interval, a decision on the claim, and the cases to check |
