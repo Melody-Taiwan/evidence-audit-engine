@@ -1,0 +1,42 @@
+[
+  {
+    "caseId": "case-01",
+    "outcome": "pass"
+  },
+  {
+    "caseId": "case-02",
+    "outcome": "pass"
+  },
+  {
+    "caseId": "case-03",
+    "outcome": "pass"
+  },
+  {
+    "caseId": "case-04",
+    "outcome": "pass"
+  },
+  {
+    "caseId": "case-05",
+    "outcome": "pass"
+  },
+  {
+    "caseId": "case-06",
+    "outcome": "pass"
+  },
+  {
+    "caseId": "case-07",
+    "outcome": "fail"
+  },
+  {
+    "caseId": "case-08",
+    "outcome": "fail"
+  },
+  {
+    "caseId": "case-09",
+    "outcome": "pass"
+  },
+  {
+    "caseId": "case-10",
+    "outcome": "pass"
+  }
+]

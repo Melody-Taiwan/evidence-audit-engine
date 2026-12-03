@@ -1,0 +1,26 @@
+{
+  "name": "evidence-audit-engine",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "vite build",
+    "demo": "node scripts/make-demo-pdf.mjs",
+    "test": "vitest run",
+    "check": "npm run typecheck && npm run build && npm test",
+    "preview:subpath": "node scripts/serve-subpath.mjs"
+  },
+  "dependencies": {
+    "pdfjs-dist": "6.5.438",
+    "vite": "8.4.1"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.4",
+    "fast-check": "4.11.0",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  }
+}

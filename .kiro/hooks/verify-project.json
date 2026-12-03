@@ -1,0 +1,14 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "verify-project",
+      "description": "Run the type checker and property tests when Kiro finishes a turn.",
+      "trigger": "AgentStop",
+      "action": {
+        "type": "command",
+        "command": "npm run typecheck && npm test"
+      }
+    }
+  ]
+}
