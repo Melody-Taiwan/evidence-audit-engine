@@ -33,7 +33,7 @@ The core identifies missing, unique, ambiguous, and unexpected records. ScoreTra
 
 ## Kiro
 
-Kiro CLI V3 implemented the reconciliation core and both app workflows from the tracked [spec](.kiro/specs/evidence-audit/requirements.md) and [steering](.kiro/steering/product.md). Kiro used property-based tests to check that evidence order preserves reconciliation, duplicate evidence stays ambiguous, and removing a known outcome cannot make the score interval narrower. Text normalization is also tested for idempotence and preservation of numeric signs.
+Kiro CLI V3 implemented the reconciliation core and both app workflows from the tracked [spec](.kiro/specs/evidence-audit/requirements.md) and [steering](.kiro/steering/product.md). Kiro used property-based tests to check that evidence order preserves reconciliation, duplicate evidence stays ambiguous, and removing a known outcome cannot make the score interval narrower. Text normalization is also tested for idempotence and preservation of numeric signs. The checked-in Kiro `Stop` hook runs the type checker and tests when a Kiro turn finishes. We verified in Kiro CLI that the hook called both commands.
 
 ## Scope
 
